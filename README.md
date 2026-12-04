@@ -37,6 +37,7 @@ Skills are called as `/dev:<skill>`, or load automatically when relevant.
 | `api-design` | Design and review REST APIs / OpenAPI |
 | `ddd-modeling` | Bounded contexts, aggregates and domain events |
 | `tech-debt` | Find, prioritize and track technical debt |
+| `project-realign` | Realign a pivoted project: status report, ADR cleanup, leftover removal plan |
 | `security-review` | OWASP-based security checklist |
 | `db-migrations` | Safe production schema migrations |
 | `conventional-commits` | Commit messages and PR descriptions |
