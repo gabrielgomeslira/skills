@@ -1,0 +1,14 @@
+{
+  "name": "skills",
+  "description": "Personal Claude skills for development and architecture",
+  "owner": {
+    "name": "Gabriel Gomes Lira"
+  },
+  "plugins": [
+    {
+      "name": "dev",
+      "source": "./plugins/dev",
+      "description": "Personal skills for software development, architecture and code quality"
+    }
+  ]
+}
